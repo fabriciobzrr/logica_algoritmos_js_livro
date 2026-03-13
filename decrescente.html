@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Decrescente</title>
+    <script src="decrescente.js" defer></script>
+    <style>
+      label,
+      button {
+        display: block;
+        margin: 0.5rem 0;
+      }
+
+      button {
+        cursor: pointer;
+        padding: 0.8rem 5rem;
+      }
+
+      input {
+        margin: 1rem 0;
+      }
+
+      .result {
+        background-color: #ccc;
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+        min-height: 400px;
+        margin: 2rem 0;
+        padding: 1rem;
+      }
+
+      h2 {
+        font-size: 2rem;
+        text-align: center;
+        color: #555;
+      }
+
+      .result p {
+        text-align: center;
+        font-size: 1.5rem;
+        font-weight: bolder;
+        color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Programa Números Decrescentes</h1>
+    <form class="frm">
+      <label for="numb"
+        >Número:
+        <input type="text" name="numb" id="numb" placeholder="Ex: 20" />
+      </label>
+      <button type="submit">Decrescer até 1</button>
+    </form>
+
+    <div class="result">
+      <h2>Resultado:</h2>
+      <p></p>
+    </div>
+  </body>
+</html>
